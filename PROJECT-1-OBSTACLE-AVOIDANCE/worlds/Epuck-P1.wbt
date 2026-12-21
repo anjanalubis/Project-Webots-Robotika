@@ -1,0 +1,151 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+  basicTimeStep 16
+}
+Viewpoint {
+  orientation -0.3895786230260427 0.4964120510329423 0.7757599964360111 1.5823747876594423
+  position 0.3980693553177312 -2.0122225262973883 2.4424305882440156
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 3 3
+  floorAppearance NULL
+  wallHeight 0.2
+}
+DEF OBSTACLE_1 Solid {
+  translation -0.6 -0.8 0.1
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.8 0.3 0.1
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.15 0.2
+      }
+    }
+  ]
+  name "obstacle_1"
+  boundingObject Box {
+    size 0.15 0.15 0.2
+  }
+}
+DEF OBSTACLE_2 Solid {
+  translation 0 -0.3 0.1
+  rotation 0 0 1 0.6
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.2 0.4 0.8
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.6 0.1 0.2
+      }
+    }
+  ]
+  name "obstacle_2"
+  boundingObject Box {
+    size 0.6 0.1 0.2
+  }
+}
+DEF OBSTACLE_3 Solid {
+  translation 0.5 0.4 0.1
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.6 0.2 0.6
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.3 0.3 0.2
+      }
+    }
+  ]
+  name "obstacle_3"
+  boundingObject Box {
+    size 0.3 0.3 0.2
+  }
+}
+DEF OBSTACLE_4 Solid {
+  translation -0.5 0.5 0.1
+  rotation 0 0 1 -0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.8 0.2
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.2 0.45 0.2
+      }
+    }
+  ]
+  name "obstacle_4"
+  boundingObject Box {
+    size 0.2 0.45 0.2
+  }
+}
+DEF OBSTACLE_5 Solid {
+  translation 0.9 -0.5 0.1
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.3 0.3 0.3
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.12 0.12 0.2
+      }
+    }
+  ]
+  name "obstacle_5"
+  boundingObject Box {
+    size 0.12 0.12 0.2
+  }
+}
+DEF GOAL Solid {
+  translation 1.2 1.2 0.002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0.8 0.2
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.3 0.3 0.004
+      }
+    }
+  ]
+  name "goal"
+}
+E-puck {
+  hidden position_0_0 118.28535998889578
+  hidden position_0_1 119.05400128816143
+  hidden linearVelocity_0 0.02522099239787212 0.0965332726436243 -1.5551072703740922e-07
+  hidden angularVelocity_0 0.014601563148253652 -0.0038291425523943714 0.022888519120551495
+  hidden rotation_1 0 1 0 5.188024459663221
+  hidden linearVelocity_1 0.025048402428969316 0.09587815221040828 -1.2226546714835212e-07
+  hidden angularVelocity_1 -4.791285742376269 1.2518059594924038 0.022857922460704644
+  hidden rotation_2 0 1 0 5.956665758928874
+  hidden linearVelocity_2 0.02535482645947651 0.09704240180875429 1.227235623020541e-07
+  hidden angularVelocity_2 -4.854743648888183 1.2683563743693953 0.022860726778708138
+  translation 0.7717857397867464 0.5941798070417631 -3.195231344604518e-05
+  rotation -0.0008571191539334344 0.0011087397510594907 0.9999990180209779 1.3157250356612393
+  controller "p1"
+}
