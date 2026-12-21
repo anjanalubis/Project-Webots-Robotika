@@ -18,7 +18,7 @@
 |---|---|
 | **Nama** | Misky Anjana Lubis |
 | **NIM** | 24080960009 |
-| **Program Studi** | Teknik Informatika |
+| **Program Studi** | Teknologi Informasi |
 | **Mata Kuliah** | Praktikum Robotika |
 | **Platform Simulasi** | Webots R2025a |
 | **Robot** | E-Puck |
