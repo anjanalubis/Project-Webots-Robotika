@@ -1,0 +1,97 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.5660027961534169 -0.10403512599667367 0.8178126480468311 3.440002400843359
+  position 1.0050160870180842 0.35810859229198505 2.020873908064185
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 0.9 0.9
+  floorTileSize 0.9 0.9
+  floorAppearance PBRAppearance {
+    baseColorMap ImageTexture {
+      url [
+        "LINEPID1.png"
+      ]
+    }
+    roughness 1
+    metalness 0
+  }
+}
+E-puck {
+  hidden position_0_0 26.70087689192522
+  hidden position_0_1 30.137655272889123
+  hidden linearVelocity_0 -0.03523759488608255 -0.048436796578891536 -1.2648887544362452e-07
+  hidden angularVelocity_0 -0.005456859807232809 0.00399402445815814 0.1444660343239283
+  hidden rotation_1 0 1 0 1.568135663206873
+  hidden rotation_2 0 1 0 5.004914044170778
+  translation 0.05470552144152208 0.2255070712412461 -6.401183153973908e-05
+  rotation -4.771896560135194e-05 -2.5781654114250987e-05 0.9999999985291033 -2.1948445037676594
+  controller "p3"
+  groundSensorsSlot [
+    Solid {
+      children [
+        DistanceSensor {
+          translation 0 0.02 0.003
+          rotation 0 1 0 1.570796
+          name "gs0"
+          lookupTable [
+            0 1000 0.002
+            0.016 300 0.004
+          ]
+          type "infra-red"
+        }
+        DistanceSensor {
+          translation 0 0.01 0.003
+          rotation 0 1 0 1.570796
+          name "gs1"
+          lookupTable [
+            0 1000 0.002
+            0.016 300 0.004
+          ]
+          type "infra-red"
+        }
+        DistanceSensor {
+          translation 0 0 0.003
+          rotation 0 1 0 1.570796
+          name "gs2"
+          lookupTable [
+            0 1000 0.002
+            0.016 300 0.004
+          ]
+          type "infra-red"
+        }
+        DistanceSensor {
+          translation 0 -0.01 0.003
+          rotation 0 1 0 1.570796
+          name "gs3"
+          lookupTable [
+            0 1000 0.002
+            0.016 300 0.004
+          ]
+          type "infra-red"
+        }
+        DistanceSensor {
+          translation 0 -0.02 0.003
+          rotation 0 1 0 1.570796
+          name "gs4"
+          lookupTable [
+            0 1000 0.002
+            0.016 300 0.004
+          ]
+          type "infra-red"
+        }
+      ]
+    }
+  ]
+}
