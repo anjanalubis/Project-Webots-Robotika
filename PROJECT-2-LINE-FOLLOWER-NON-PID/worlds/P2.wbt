@@ -1,0 +1,50 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puckGroundSensors.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation 0.06726979776911687 0.9952876245079209 -0.0698378035843197 1.5380195571026196
+  position -0.3537524135016551 -0.06957613484089191 2.3558481973092174
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 0.9 0.9
+  floorTileSize 0.9 0.9
+  floorAppearance PBRAppearance {
+    baseColorMap ImageTexture {
+      url [
+        "track.png"
+      ]
+    }
+    roughness 1
+    metalness 0
+  }
+}
+E-puck {
+  hidden position_0_0 790.5446506832029
+  hidden position_0_1 877.2058722305646
+  hidden linearVelocity_0 -0.047243095128948843 0.007637889918168565 -7.1655614717277234e-06
+  hidden angularVelocity_0 0.00038372835126777584 0.006112656864073036 0.42409289333770217
+  hidden rotation_1 0 -1 0 1.136698021424979
+  hidden linearVelocity_1 -0.03636274767578092 0.005914906433878415 -4.582989908863518e-06
+  hidden angularVelocity_1 -0.2868840430747119 -1.7708421414977666 0.42571195295596737
+  hidden rotation_2 0 -1 0 2.4400707745774697
+  hidden linearVelocity_2 -0.05809947665525714 0.00936641093499681 -4.954350420805008e-06
+  hidden angularVelocity_2 -0.47692587849032886 -2.9557229014123947 0.4327874063182814
+  translation -0.06438242069204127 -0.11621216487267899 -7.020127470648042e-05
+  rotation 0.0008230828927395345 -0.0001906439644073587 -0.9999996430946516 -2.989551150173213
+  controller "p2"
+  groundSensorsSlot [
+    E-puckGroundSensors {
+    }
+  ]
+}
